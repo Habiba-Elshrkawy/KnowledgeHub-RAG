@@ -1,0 +1,16 @@
+fastapi
+uvicorn
+streamlit
+requests
+python-dotenv
+groq
+qdrant-client
+rank-bm25
+sentence-transformers
+numpy
+pandas
+datasets
+pyodbc
+sqlalchemy
+langchain-text-splitters
+langgraph
